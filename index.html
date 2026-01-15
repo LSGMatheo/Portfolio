@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="accueil" class="hero-container">
+        <div class="profile-card">
+            <div class="profile-photo">
+                <img src="images/Lesage_matheo.png" alt="LESAGE MATHEO"> </div>
+
+            <div class="profile-info">
+                <h1>LESAGE Mathéo</h1>
+                <p class="subtitle">Technicien réseau</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="profile-actions">
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn btn-primary">Mes Projets</a>
+                    <a href="#contact" class="btn btn-outline">Me Contacter →</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="projets">
+        <h2>Mes Projets</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Nom du Projet 1</h3>
+                    <p>Description courte des technologies utilisées (React, Node.js...).</p>
+                    <a href="#">Voir le projet</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Nom du Projet 2</h3>
+                    <p>Description d'une application mobile ou d'un site e-commerce.</p>
+                    <a href="#">Voir le projet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Me Contacter</h2>
+        <form>
+            <input type="text" placeholder="Votre Nom" required>
+            <input type="email" placeholder="Votre Email" required>
+            <textarea rows="5" placeholder="Votre Message" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lesage Mathéo - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
